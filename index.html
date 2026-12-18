@@ -57,6 +57,14 @@
     a { color: var(--indigo); }
     strong { color: var(--text); }
 
+
+    .table-wrap { overflow-x: auto; margin: 0 0 16px; border: 1px solid var(--border); border-radius: 10px; }
+    table { border-collapse: collapse; width: 100%; font-size: .93rem; min-width: 520px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--border); }
+    th { background: var(--soft); color: var(--indigo); font-family: Poppins, "DM Sans", sans-serif; font-weight: 600; font-size: .85rem; }
+    tbody tr:last-child td { border-bottom: 0; }
+    td:first-child { font-weight: 500; white-space: nowrap; }
+
     footer { background: var(--indigo); color: #e8e6fa; text-align: center; padding: 24px 20px; font-size: .875rem; }
     footer a { color: #fff; }
   </style>
@@ -72,7 +80,7 @@
   <div class="hero">
     <div class="inner">
       <h1>Terms &amp; Conditions and Privacy Policy</h1>
-      <p class="updated">GramIQ · Last updated: 7 September 2026</p>
+      <p class="updated">GramIQ · Last updated: 18 December 2026</p>
       <nav aria-label="Sections">
         <a href="#who-we-are">Who we are</a>
         <a href="#terms">Terms &amp; conditions</a>
@@ -94,7 +102,7 @@
         <li><strong>Crop Advisory:</strong> AI-assisted crop disease/pest diagnosis from photos you upload, community discussion, and expert-reviewed solutions.</li>
         <li><strong>Weather &amp; Farming Advisory:</strong> Location-based weather forecasts and best-time-of-day farming recommendations for your crops.</li>
         <li><strong>Drone Spraying Booking:</strong> Booking pesticide-spraying services through our third-party drone-service partner.</li>
-        <li><strong>Farm Finance Tools:</strong> Expense/income tracking, profit-per-acre and profit-per-quintal summaries, and ledger digitization from photos.</li>
+        <li><strong>Farm Finance Tools:</strong> Expense/income tracking, profit-per-acre and profit-per-quintal summaries, ledger digitization from photos, and a chat assistant for your own expense records.</li>
         <li><strong>FPO Membership:</strong> Discovering and joining Farmer Producer Organisations (FPOs), with a digital membership ID and QR code.</li>
         <li><strong>Gold Coin Rewards:</strong> Earn gold coins for everyday actions in the app (sign-up, referrals, daily activity) that can be redeemed for discounts on eligible services.</li>
       </ul>
@@ -107,7 +115,7 @@
       <h2>Terms &amp; conditions</h2>
 
       <h3>AI-Generated Advisory Disclaimer</h3>
-      <p>Crop disease diagnosis, treatment recommendations, and other AI-assisted outputs in the App are general guidance only. They may be incomplete or inaccurate and are not a substitute for the advice of a qualified agronomist, plant pathologist, or agricultural extension officer. Always verify before making significant decisions, and follow product labels and local agricultural regulations for any pesticide, fertilizer, or chemical use.</p>
+      <p>Crop disease diagnosis, treatment recommendations, and other AI-assisted outputs in the App are general guidance only. These outputs are generated using Google's Gemini API (see "AI Features &amp; Third-Party AI Services" under Data and privacy). They may be incomplete or inaccurate and are not a substitute for the advice of a qualified agronomist, plant pathologist, or agricultural extension officer. Always verify before making significant decisions, and follow product labels and local agricultural regulations for any pesticide, fertilizer, or chemical use.</p>
 
       <h3>Payments &amp; Third-Party Partners</h3>
       <p>Drone spraying services are fulfilled by an independent third-party partner - GramIQ facilitates booking and payment but is not the service provider; service quality and on-ground fulfillment are the partner's responsibility. Payments may be made Cash on Delivery/Completion or online through a third-party payment gateway, which processes your payment details directly - GramIQ never stores your card, UPI, or bank credentials. Weather forecasts are sourced from a third-party provider and are estimates only.</p>
@@ -124,25 +132,57 @@
       <p>To the maximum extent permitted by law, GramIQ is not liable for indirect or consequential damages arising from your use of the App, including crop loss or financial decisions made using in-App data. These Terms may be updated from time to time; continued use of the App after an update means you accept the revised Terms. These Terms are governed by the laws of India.</p>
 
       <h3>Privacy</h3>
-      <p>We collect only the information needed to provide these services - your phone number, location, and the farm data you choose to add. We do not sell your personal data to third parties. Photos you upload (crop images, invoices, your profile photo) are stored securely and used only to power the corresponding feature.</p>
+      <p>We collect only the information needed to provide these services - your phone number, location, and the farm data you choose to add. We do not sell your personal data to third parties. Photos you upload (crop images, invoices, your profile photo) are stored securely and used only to power the corresponding feature. When you use an AI feature, the content you submit is sent to Google's Gemini API for processing, as described under Data and privacy.</p>
     </section>
 
     <section id="data-and-privacy">
       <h2>Data and privacy</h2>
 
       <h3>What Data We Collect</h3>
-      <p>To provide GramIQ's services, we collect: your mobile number (for OTP-based login), name and profile photo, farm location (village/taluka/district/state/country, and GPS coordinates when you share them), land and crop details, financial records you enter (expenses, income, produce quantities), photos you upload (crop-disease images, invoice/bill scans, profile avatar), and your in-app activity (crop advisory queries, comments, likes, gold coin activity).</p>
+      <p>To provide GramIQ's services, we collect: your mobile number (for OTP-based login), name and profile photo, farm location (village/taluka/district/state/country, and GPS coordinates when you share them), land and crop details, financial records you enter (expenses, income, produce quantities), photos you upload (crop-disease images, invoice/bill scans, profile avatar), and your in-app activity (crop advisory queries, comments, likes, messages to the Farm Finance Assistant, gold coin activity).</p>
 
       <h3>How We Use Your Data</h3>
       <ul>
-        <li>To power Crop Advisory (AI diagnosis of the photos you upload), Weather forecasts, and Farm Finance tracking.</li>
+        <li>To power Crop Advisory (AI diagnosis of the photos you upload), Weather forecasts, and Farm Finance tracking (including AI reading of bill/invoice photos and the Farm Finance Assistant chat).</li>
         <li>To connect you with nearby FPOs and Mandi price information relevant to your location.</li>
         <li>To process Drone Spraying bookings through our third-party service partner.</li>
         <li>To calculate and award Gold Coin rewards, and to show ranking/leaderboard positions - your first name and general location (never your phone number) may be visible to other users on the leaderboard and in Crop Advisory community posts.</li>
       </ul>
 
       <h3>Third-Party Sharing</h3>
-      <p>We share only what's necessary to deliver a feature: your crop-diagnosis photos and description with our AI diagnosis provider; your booking and payment details with our drone-spraying partner and payment gateway to fulfill a booking; your location with our weather and mapping providers to fetch a forecast or resolve an address. We do not sell your personal data to advertisers or other third parties.</p>
+      <p>We share only what's necessary to deliver a feature: the content you submit to our AI features (crop-diagnosis photos and description, bill/invoice photos, and Farm Finance Assistant chat messages) with Google, our AI provider (see "AI Features &amp; Third-Party AI Services" below); your booking and payment details with our drone-spraying partner and payment gateway to fulfill a booking; your location with our weather and mapping providers to fetch a forecast or resolve an address. We do not sell your personal data to advertisers or other third parties.</p>
+
+      <h3>AI Features &amp; Third-Party AI Services</h3>
+      <p><strong>Which AI service do we use?</strong> GramIQ uses Google's Gemini API as its only AI provider. We do not use any other AI service. We also use the Google Cloud Translation API, but only to translate our own fixed reference lists (such as crop names and categories) - never your content.</p>
+      <p><strong>Do we share data with third-party AI services?</strong> Yes. The specific content you submit to the features below is sent to Google's Gemini API for processing. Google is the only third party that receives this data. We do not sell or share it with advertisers or data brokers.</p>
+      <p><strong>What data is sent, and why?</strong></p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Feature</th><th>What is sent</th><th>Why</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Crop Advisory</td>
+              <td>The crop photo you upload, your written description of the problem, and your chosen language</td>
+              <td>To identify the disease or pest and suggest treatment</td>
+            </tr>
+            <tr>
+              <td>Bill / Invoice Scan</td>
+              <td>A photo of a farm bill or receipt, plus the related crop name if you give one</td>
+              <td>To read the amounts and items so you don't have to type them</td>
+            </tr>
+            <tr>
+              <td>Farm Finance Assistant (chat)</td>
+              <td>Your typed message, your first name, and your language preference</td>
+              <td>To hold a natural conversation about your own expense records</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>What is never sent to any AI service:</strong> your mobile number, OTP, GPS coordinates, land records, saved financial history, profile photo, bank/UPI/card details, or any payment information.</p>
+      <p><strong>When is data sent?</strong> Only at the moment you perform the action - for example, taking a photo or sending a chat message. Nothing is sent to an AI service in the background.</p>
+      <p><strong>Where is your consent?</strong> You must accept these Terms &amp; Conditions and this Privacy Policy before registration can be completed, so you cannot create an account without agreeing. You can read them again at any time in the App under <em>Terms &amp; Privacy</em>, available in all six supported languages. When this policy is updated, the App shows you the new version and records your fresh acceptance.</p>
 
       <h3>Data Storage &amp; Security</h3>
       <p>Your data is stored on secured cloud infrastructure. Uploaded photos are stored in access-controlled cloud storage and used only to power the corresponding feature. We do not store your card, UPI, or bank details - payments are processed directly by our payment gateway partner.</p>
